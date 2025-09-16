@@ -9,7 +9,7 @@ of [c2rust].
 
 ```toml
 [dependencies]
-unsafe-libyaml = "0.2"
+unsafe-libyaml-norway = "0.2"
 ```
 
 *Compiler support: requires rustc 1.60+*
